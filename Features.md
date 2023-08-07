@@ -1,0 +1,4 @@
+This project focuses on two main features-- spots and reviews. The user can create, read, update, and delete spots. They can view all spots, one spot, or just the spots belonging to them. They can create a new spot, which will then be added to their 'manage spots' page, as well as the index page. They can also update or delete any of their own spots. The user can also create, read, update, and delete reviews. They can view all the reviews for a certain spot, or all the reviews they have written. They can manage all their own reviews on their 'manage reviews' page, which also allows them to update or delete. For each individual spot, they can read others' reviews, create a new review, or delete reviews that they have left.
+
+Additional features include responsive styling, user-friendly design, input validation, and error handling.
+
