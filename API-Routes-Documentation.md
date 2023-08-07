@@ -1,10 +1,10 @@
 These API routes were provided by App Academy and were used as a guideline for creating this project.
 
-# `<name of application here>`
+# Retreet`
 
 ## Database Schema Design
 
-`<insert database schema design here>`
+<img width="742" alt="68747470733a2f2f61707061636164656d792d6f70656e2d6173736574732e73332e75732d776573742d312e616d617a6f6e6177732e636f6d2f4d6f64756c61722d437572726963756c756d2f636f6e74656e742f7765656b2d31322f616972626e622d64622d73636865" src="https://github.com/ez111640/API-Project/assets/126621503/d95c0547-53f4-48b2-ab98-4bacf14ca229">
 
 ## API Documentation
 
